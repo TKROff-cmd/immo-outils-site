@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Outils immobilier</title>
+<style>:root{--bg:#f3f5f7;--sf:#fff;--ink:#14213d;--mu:#5b6672;--ln:#d5dbe1;--ac:#1f5c4d}@media(prefers-color-scheme:dark){:root{--bg:#10161d;--sf:#18212b;--ink:#e8edf2;--mu:#9aa6b2;--ln:#2c3846;--ac:#5cc2a4}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px}
+form{background:var(--sf);border:1px solid var(--ln);border-radius:10px;padding:28px 24px;width:100%;max-width:360px}h1{font:600 22px Georgia,serif;margin:0 0 18px}
+input[type=password]{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--ln);border-radius:8px;background:var(--bg);color:var(--ink)}input.err{border-color:#c0392b}
+label{display:flex;gap:8px;align-items:center;margin:14px 0;color:var(--mu);font-size:14px}button{width:100%;font:inherit;font-weight:600;padding:10px;border:0;border-radius:8px;background:var(--ac);color:#fff;cursor:pointer}button:disabled{opacity:.6}</style></head>
+<body><form id="f"><h1>Outils immobilier</h1>
+<input type="password" id="p" placeholder="Mot de passe" autocomplete="current-password" autofocus required>
+<label><input type="checkbox" id="r" checked> Rester connecté sur cet appareil</label>
+<button id="b">Ouvrir</button></form>
+<script>
+(function(){
+var P={"iv":"6kjfEnOyvCShGd2W","data":"7VLRyLVu29CSeGG0w7SFCrV8Whe9RlMQ+RwHiV/zs0ITozi3GMP+9LkpYDmpPbRMx7+yagtLf7iOdDaAZcrirnPtcFvjQ/0uQ3nqY2fQGb6PxgaqyrYxjKZRKMS3mb3HBVRgG/GpFRed8NbdAQIYDFOUKfiQs4GTCYblLiYHrP52r2AR3WGl5MPTYk6z4uV/uAMEGgBTvhv3GJtxfU0dQZSAf8Qfx5xAT2Q0CNqD9hNhGtZxtLI1h997tvU0KeKdPwW7JhsEXiMwYRgq4QgPUqXIMSDMm/XNo8lPFNxg1VtG0R7wgnwmr5V0yfp6Q6cNOMwDr0+EJmTzaq+LpgOt0l/nlFj6hzGCtQKtMJvWXNKW+zFmSznRucHTLASP+7HcpDIwzgizRrqvoVybzLZZX5aL40XZafLj55u82OissCkYGzPVjnhuH7Ed465DrJ2uj8oqDLhiOH819BtFldQLtk5PXl9aQKzfJ7X0HybDayC1eivRAewKN/wqV++SeQwIpW/ahbUwkRbp6Z9QDOQ9hzv6eFoGJabxC+jmwwTT6x/XbsCLXRxfjUgahbGlEr0AxugFm11qxGRQcqgLH8xww3qg6Nt/YEuefUkbdj/xaf49YA3nUmYTahu/3/L87uBepGDqNDrwS1GcDlTYWalh0zI+hyDmwRNyb2AQgYCa8+tvj7+Vw6oXHOUr5x2xIKYCwZZeh749rjlF5vp1PB0sKZXeyiy4X3xi4Jno3ZfuDLxqkiDP6CLz2nGBFV2AToRLrjiFBz92FUjcpn5llsEXss1xanzAQw4Ud8lgjQ2XX9rl/4fc7LmZWtubzAdc0a3fVy8XQ2+rvNFrPg8e8AHg5B2KaxlrlLcB6KeapN6wXPGtVlaQ3tng7XarVkLlkbyu8LHh7zHYQbUMy2uO37OGooSlCnjRpVTn5jN95CSUVptSfv3cj5ODtCu0GZuJOaY1G6m2Xmv5teFvnCoGXEkvMp/+V3slFwhPHdd+H++aYlUJKiXpOFdhF7rQMJ6xzSCGYG7/UFfw0YId6BFjq+qPArVRmlezVgGYZbfVkl501tqGMkq1yRGIdbFl+mfxToJYoGoqi1gs2OQK5rTQbLPC98kw0ARCeVJnwxFXrGEtpgLy99qK41q351yLBxXZXWZZH+Yd4OFcF9E+TsgCRKcD/+VcHYwbdKgpD/m2ENkqbG6Iz0eIMHQ9r9ti+6cThdlxD+eI6qD4cytNnGwSjDu9jzpA6VLGKNNYcCuPF9y4ed1GzQJA3/oyOGkFJ76Zh5fBCLcFhHgKEBDtPUAHsquuSq68ypZbIqvShVz2eSC+p//lxXRmExicASlikwJBxPuQ185g1C8QC2jpO2UDwVIDusCkBPxlfKn+XzMCi9zykoFGS43VbspeS36OiMx/jd2T6jD8+wep9Pt3GqLSS06d1J0AkZHOZcLSpaO0ta0AZXr1ntFymaMHXA9CaXnbsuBRe0C1ueMYMogWtCSRIvW1WB7X0AeA/yhDUmu59aRukHhT/QvJ8cIlcte6nfndIhcT0rRc/+fDIDOjv5L8Pe4tvgNH61NstSRyEVQzrCDgTMmd8KjZ7Uhh"},S="035b34cc4eff3a3fdaf0c0a5e6577de7",I=600000,C="a4a1ab5596ef29ca",K='site_cle';
+function hx(h){var a=new Uint8Array(h.length/2);for(var i=0;i<a.length;i++)a[i]=parseInt(h.substr(i*2,2),16);return a}
+function b64(s){var b=atob(s),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);return a}
+function tob64(u){var s='';u=new Uint8Array(u);for(var i=0;i<u.length;i++)s+=String.fromCharCode(u[i]);return btoa(s)}
+function verif(raw){var v=new Uint8Array(raw.byteLength+5);v.set(new Uint8Array(raw));v.set(new TextEncoder().encode('verif'),raw.byteLength);
+ return crypto.subtle.digest('SHA-256',v).then(function(d){return Array.from(new Uint8Array(d)).map(function(x){return('0'+x.toString(16)).slice(-2)}).join('').slice(0,16)})}
+function open(raw){return verif(raw).then(function(v){if(v!==C)throw 0;
+ return crypto.subtle.importKey('raw',raw,'AES-GCM',false,['decrypt'])}).then(function(k){
+ return crypto.subtle.decrypt({name:'AES-GCM',iv:b64(P.iv)},k,b64(P.data))}).then(function(t){
+ var h=new TextDecoder().decode(t);return new Promise(function(ok){
+ function w(){setTimeout(function(){document.open();document.write(h);document.close();ok()},0)}
+ if(document.readyState==='complete')w();else window.addEventListener('load',w)})})}
+var m=localStorage.getItem(K)||sessionStorage.getItem(K);
+if(m){open(b64(m).buffer).catch(function(){localStorage.removeItem(K);sessionStorage.removeItem(K)})}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var p=document.getElementById('p'),b=document.getElementById('b');b.disabled=true;p.classList.remove('err');
+ crypto.subtle.importKey('raw',new TextEncoder().encode(p.value),'PBKDF2',false,['deriveBits']).then(function(k){
+ return crypto.subtle.deriveBits({name:'PBKDF2',salt:hx(S),iterations:I,hash:'SHA-256'},k,256)}).then(function(raw){
+ return verif(raw).then(function(v){if(v!==C)throw 0;(document.getElementById('r').checked?localStorage:sessionStorage).setItem(K,tob64(raw));return open(raw)})}).catch(function(){
+ b.disabled=false;p.classList.add('err');p.select()})});
+})();
+</script></body></html>
